@@ -56,7 +56,7 @@
         "observacao": "mostra Espaço Nutrire em Goiânia e informa que o endereço exato será confirmado"
       }
     },
-    "email_rodape": "oculto quando não há e-mail configurado, Rodape.tsx renderiza o item somente se contact.email.address estiver preenchido",
+    "email_rodape": "oculto quando não há e-mail configurado, Rodape.tsx e PreContato.tsx renderizam o item somente se contact.email.address estiver preenchido, rótulos sem dois pontos, verificado ao vivo",
     "copy_sem_dois_pontos_nem_hifen": true
   },
   "foto": {
@@ -70,9 +70,10 @@
     "proximo_passo": "o usuário envia o arquivo concedido depois, gerar a foto em alta resolução e substituir o retrato e configurar og:image e twitter:image"
   },
   "video_hero": {
-    "status": "verificacao_pendente",
-    "config": "videos.enabled true, arquivos locais do modelo em public/assets/aistudio, capa usada quando o vídeo falha",
-    "observacao": "se o vídeo falhar na verificação ao vivo, desativar os vídeos e usar a capa"
+    "status": "funcionando",
+    "verificado_ao_vivo_em": "2026-12-09",
+    "config": "videos.enabled true, arquivos locais do modelo em public/assets/aistudio",
+    "observacao": "vídeo de fundo da hero verificado tocando ao vivo no desktop, quadros mudando entre capturas, arquivo local, sem URL do Pexels, a hero fica verde sólida só enquanto o vídeo carrega no primeiro acesso"
   },
   "dm": {
     "enviada": false,
