@@ -1,6 +1,6 @@
 import heroCoverDesktopImg from './assets/images/hero_cover_desktop_1796673682403.jpg';
 import heroCoverMobileImg from './assets/images/hero_cover_mobile_clean_1796673695975.jpg';
-import portraitMarinaImg from './assets/images/portrait_marina_duarte_1796668998562.jpg';
+import portraitMarianaAndradeImg from './assets/images/retrato-mariana-andrade-site.jpg';
 import areaClinicaImg from './assets/images/area_nutricao_clinica_1796674476866.jpg';
 import areaEsportivaImg from './assets/images/area_nutricao_esportiva_1796674476977.jpg';
 import areaOrganizacaoImg from './assets/images/hero_nutrition_editorial_1796668997777.jpg';
@@ -343,10 +343,10 @@ export const siteConfig: SiteConfig = {
       ],
     },
     portrait: {
-      src: portraitMarinaImg,
-      alt: 'Retrato ilustrativo em ambiente claro de consultório',
+      src: portraitMarianaAndradeImg,
+      alt: 'Retrato de Mariana de Andrade em ambiente claro de consultório',
       objectPosition: '50% 18%',
-      caption: 'Retrato ilustrativo, foto da profissional em atualização.',
+      caption: 'Retrato de Mariana de Andrade, nutricionista em Goiânia.',
     },
   },
   brand: {
