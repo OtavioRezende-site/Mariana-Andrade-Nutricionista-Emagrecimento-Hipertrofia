@@ -1,0 +1,81 @@
+{
+  "lead": {
+    "numero": 42,
+    "status": "qualificada",
+    "nome": "Mariana de Andrade",
+    "instagram": {
+      "handle": "@marianadeandradenutri",
+      "url": "https://www.instagram.com/marianadeandradenutri",
+      "seguidores": 18741,
+      "posts": 1927
+    },
+    "nicho": "Emagrecimento e Hipertrofia",
+    "copy": 2,
+    "whatsapp": "(62) 99817-7728",
+    "whatsapp_numero_internacional": "5562998177728",
+    "cidade": "Goiânia",
+    "consultorio": "Espaço Nutrire",
+    "experiencia": "há 14 anos transformando corpos e vidas",
+    "formacao": ["MSc Nutrição e Saúde", "Esp. Esportiva", "Emagrecimento", "Estética"],
+    "atendimento": ["presencial", "online"],
+    "destaques_instagram": ["Resultados", "Depoimentos", "Consultas"],
+    "tem_site_proprio": false,
+    "dm_anterior": false,
+    "seguidores_em_comum": false,
+    "nota": 4,
+    "crn": null,
+    "crn_status": "não encontrado",
+    "precos": null,
+    "precos_status": "não confirmados",
+    "endereco_exato": null,
+    "endereco_status": "não confirmado",
+    "email": null,
+    "email_status": "não configurado"
+  },
+  "site": {
+    "repositorio": "OtavioRezende-site/Mariana-Andrade-Nutricionista-Emagrecimento-Hipertrofia",
+    "modelo": "OtavioRezende-site/Modelo-LP-Nutricionista",
+    "url": "https://otaviorezende-site.github.io/Mariana-Andrade-Nutricionista-Emagrecimento-Hipertrofia/",
+    "github_pages": {
+      "fonte": "GitHub Actions",
+      "confirmado_antes_do_primeiro_deploy": true
+    },
+    "data_criacao": "2026-12-09",
+    "secoes": {
+      "planos": {
+        "ativa": false,
+        "motivo": "preços não confirmados, nenhum valor inventado"
+      },
+      "depoimentos": {
+        "ativa": false,
+        "motivo": "nenhum depoimento inventado, lista vazia"
+      },
+      "localizacao": {
+        "ativa": true,
+        "endereco_confirmado": false,
+        "observacao": "mostra Espaço Nutrire em Goiânia e informa que o endereço exato será confirmado"
+      }
+    },
+    "email_rodape": "oculto quando não há e-mail configurado, Rodape.tsx renderiza o item somente se contact.email.address estiver preenchido",
+    "copy_sem_dois_pontos_nem_hifen": true
+  },
+  "foto": {
+    "status": "pendente",
+    "motivo": "nenhum arquivo de foto foi concedido nesta tarefa, não foi possível enviar a foto real ao GitHub pelo navegador",
+    "regra": "gerar foto em alta resolução a partir da foto real dela, rosto exatamente igual, e usar no retrato do site e na prévia do link og:image e twitter:image",
+    "retrato_atual": "imagem ilustrativa do modelo, com legenda Retrato ilustrativo, foto da profissional em atualização, sem afirmar que é a Mariana",
+    "og_image": null,
+    "twitter_image": null,
+    "og_image_status": "não configurado, foto do modelo não foi usada como prévia, nenhuma URL do Instagram com expiração e nenhum proxy foram usados como retrato definitivo",
+    "proximo_passo": "o usuário envia o arquivo concedido depois, gerar a foto em alta resolução e substituir o retrato e configurar og:image e twitter:image"
+  },
+  "video_hero": {
+    "status": "verificacao_pendente",
+    "config": "videos.enabled true, arquivos locais do modelo em public/assets/aistudio, capa usada quando o vídeo falha",
+    "observacao": "se o vídeo falhar na verificação ao vivo, desativar os vídeos e usar a capa"
+  },
+  "dm": {
+    "enviada": false,
+    "observacao": "não enviar a DM ainda, site pronto e verificado apenas"
+  }
+}
